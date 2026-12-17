@@ -1,0 +1,2339 @@
+[
+  {
+    "id": "car-171",
+    "brand": "BMW",
+    "model": "M5",
+    "body": "Седан",
+    "year": 2025,
+    "city": "Алматы",
+    "price": 89900000,
+    "mileage": 0,
+    "color": "Серый",
+    "liters": "4.4",
+    "power": 717,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/171-1.webp",
+    "photos": [
+      "images/171-1.webp",
+      "images/171-2.webp",
+      "images/171-3.webp",
+      "images/171-4.webp",
+      "images/171-5.webp"
+    ],
+    "video": "M_kYx53gYEM",
+    "source": "https://motorweek.org/road-tests/2025-bmw-m5/",
+    "description": "Подключаемый гибрид с V8 и полным приводом M xDrive.",
+    "reviews": [
+      {
+        "author": "Асель",
+        "stars": 5,
+        "text": "В городе можно ехать тихо на электротяге. На трассе особенно чувствуется запас мощности."
+      },
+      {
+        "author": "Алия",
+        "stars": 4,
+        "text": "На тесном паркинге к габаритам пришлось привыкать неделю."
+      }
+    ]
+  },
+  {
+    "id": "car-263",
+    "brand": "Lexus",
+    "model": "GX 550",
+    "body": "Внедорожник",
+    "year": 2024,
+    "city": "Астана",
+    "price": 57900000,
+    "mileage": 16700,
+    "color": "Зелёный",
+    "liters": "3.4",
+    "power": 349,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/263-1.webp",
+    "photos": [
+      "images/263-1.webp",
+      "images/263-2.webp",
+      "images/263-3.webp",
+      "images/263-4.webp",
+      "images/263-5.webp"
+    ],
+    "video": "FKyGqCV-vPs",
+    "source": "https://motorweek.org/road-tests/2024-lexus-gx550/",
+    "description": "Рамный внедорожник с понижающей передачей и турбомотором V6.",
+    "reviews": [
+      {
+        "author": "Жанна",
+        "stars": 5,
+        "text": "С высокой посадки хорошо видны края капота. На грунтовке подвеска работает мягко."
+      },
+      {
+        "author": "Антон",
+        "stars": 3,
+        "text": "На второй ряд детям удобнее забираться с подножкой."
+      }
+    ]
+  },
+  {
+    "id": "car-222",
+    "brand": "Toyota",
+    "model": "Camry",
+    "body": "Седан",
+    "year": 2025,
+    "city": "Шымкент",
+    "price": 19490000,
+    "mileage": 0,
+    "color": "Бирюзовый",
+    "liters": "2.5",
+    "power": 225,
+    "fuel": "Гибрид",
+    "drive": "Передний",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/222-1.webp",
+    "photos": [
+      "images/222-1.webp",
+      "images/222-2.webp",
+      "images/222-3.webp",
+      "images/222-4.webp",
+      "images/222-5.webp"
+    ],
+    "video": "A-sEu1BqXqE",
+    "source": "https://motorweek.org/road-tests/2025-toyota-camry/",
+    "description": "Гибридный седан с бесступенчатой трансмиссией и просторным вторым рядом.",
+    "reviews": [
+      {
+        "author": "Бекзат",
+        "stars": 5,
+        "text": "В утренних пробках часто едет на электротяге. Переход на бензин почти не слышен."
+      },
+      {
+        "author": "Лаура",
+        "stars": 5,
+        "text": "Сзади свободно даже за высоким водителем. Багажник глубокий."
+      }
+    ]
+  },
+  {
+    "id": "car-111",
+    "brand": "Kia",
+    "model": "Sportage",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Караганда",
+    "price": 17990000,
+    "mileage": 0,
+    "color": "Голубой",
+    "liters": "1.6",
+    "power": 232,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/111-1.webp",
+    "photos": [
+      "images/111-1.webp",
+      "images/111-2.webp",
+      "images/111-3.webp",
+      "images/111-4.webp",
+      "images/111-5.webp"
+    ],
+    "video": "hoz19bhsfvg",
+    "source": "https://motorweek.org/road-tests/2026-kia-sportage/",
+    "description": "Семейный кроссовер с гибридной силовой установкой и широким экраном приборов.",
+    "reviews": [
+      {
+        "author": "Сауле",
+        "stars": 5,
+        "text": "Влезла детская коляска и ещё осталось место для сумок."
+      },
+      {
+        "author": "Айдос",
+        "stars": 4,
+        "text": "В дождь заднее стекло быстро пачкается, зато боковые зеркала большие."
+      }
+    ]
+  },
+  {
+    "id": "car-273",
+    "brand": "BMW",
+    "model": "X6",
+    "body": "Кроссовер",
+    "year": 2024,
+    "city": "Алматы",
+    "price": 48990000,
+    "mileage": 17700,
+    "color": "Синий",
+    "liters": "3.0",
+    "power": 375,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/273-1.webp",
+    "photos": [
+      "images/273-1.webp",
+      "images/273-2.webp",
+      "images/273-3.webp",
+      "images/273-4.webp",
+      "images/273-5.webp"
+    ],
+    "video": "MAk7rU22yp4",
+    "source": "https://motorweek.org/road-tests/2024-bmw-x6/",
+    "description": "Купеобразный кроссовер xDrive40i с рядной турбошестёркой и полным приводом.",
+    "reviews": [
+      {
+        "author": "Марат",
+        "stars": 5,
+        "text": "На длинных перегонах нравится поддержка кресел. Машина уверенно держит прямую."
+      },
+      {
+        "author": "Елена",
+        "stars": 4,
+        "text": "Из-за ската крыши при парковке чаще смотрю в камеру."
+      }
+    ]
+  },
+  {
+    "id": "car-53",
+    "brand": "Toyota",
+    "model": "RAV4",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Актобе",
+    "price": 21990000,
+    "mileage": 0,
+    "color": "Серый",
+    "liters": "2.5",
+    "power": 236,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/53-1.webp",
+    "photos": [
+      "images/53-1.webp",
+      "images/53-2.webp",
+      "images/53-3.webp",
+      "images/53-4.webp",
+      "images/53-5.webp"
+    ],
+    "video": "mxkZWgCrUVk",
+    "source": "https://motorweek.org/road-tests/2026-toyota-rav4/",
+    "description": "Полноприводный гибрид для городских поездок и выездов за город.",
+    "reviews": [
+      {
+        "author": "Алия",
+        "stars": 5,
+        "text": "Зимой уверенно трогается в гору у дома."
+      },
+      {
+        "author": "Арман",
+        "stars": 4,
+        "text": "Понравилась высота погрузки. Велосипед со снятым колесом вошёл легко."
+      }
+    ]
+  },
+  {
+    "id": "car-83",
+    "brand": "Hyundai",
+    "model": "Palisade",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Астана",
+    "price": 31900000,
+    "mileage": 0,
+    "color": "Графитовый",
+    "liters": "2.5",
+    "power": 329,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/83-1.webp",
+    "photos": [
+      "images/83-1.webp",
+      "images/83-2.webp",
+      "images/83-3.webp",
+      "images/83-4.webp",
+      "images/83-5.webp"
+    ],
+    "video": "-rjTTSWxcFs",
+    "source": "https://motorweek.org/road-tests/2026-hyundai-palisade/",
+    "description": "Большой трёхрядный кроссовер с гибридным приводом.",
+    "reviews": [
+      {
+        "author": "Антон",
+        "stars": 5,
+        "text": "Детям понравился третий ряд. В дальней дороге всем хватило места."
+      },
+      {
+        "author": "Данияр",
+        "stars": 4,
+        "text": "В старом дворе развернуться в один приём получается редко."
+      }
+    ]
+  },
+  {
+    "id": "car-243",
+    "brand": "Mercedes-Benz",
+    "model": "E 450 4MATIC",
+    "body": "Седан",
+    "year": 2024,
+    "city": "Алматы",
+    "price": 46490000,
+    "mileage": 27800,
+    "color": "Зелёный",
+    "liters": "3.0",
+    "power": 375,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/243-1.webp",
+    "photos": [
+      "images/243-1.webp",
+      "images/243-2.webp",
+      "images/243-3.webp",
+      "images/243-4.webp",
+      "images/243-5.webp"
+    ],
+    "video": "STL7NLGq7Bs",
+    "source": "https://motorweek.org/road-tests/2024-mercedes-benz-e450-4matic/",
+    "description": "Седан E-класса с рядным шестицилиндровым двигателем и приводом 4MATIC.",
+    "reviews": [
+      {
+        "author": "Лаура",
+        "stars": 5,
+        "text": "На трассе тихо, голос при разговоре повышать не приходится."
+      },
+      {
+        "author": "Роман",
+        "stars": 5,
+        "text": "Красивый салон. К многочисленным настройкам экрана надо привыкнуть."
+      }
+    ]
+  },
+  {
+    "id": "car-72",
+    "brand": "Land Rover",
+    "model": "Defender 110",
+    "body": "Внедорожник",
+    "year": 2026,
+    "city": "Атырау",
+    "price": 76990000,
+    "mileage": 0,
+    "color": "Бежевый",
+    "liters": "5.0",
+    "power": 493,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/72-1.webp",
+    "photos": [
+      "images/72-1.webp",
+      "images/72-2.webp",
+      "images/72-3.webp",
+      "images/72-4.webp",
+      "images/72-5.webp"
+    ],
+    "video": "Vjtn9qd4KZY",
+    "source": "https://motorweek.org/road-tests/2026-land-rover-defender-110/",
+    "description": "Пятидверный внедорожник с двигателем V8 и режимами для разных покрытий.",
+    "reviews": [
+      {
+        "author": "Айдос",
+        "stars": 5,
+        "text": "Загружали снаряжение через широкую заднюю дверь. На камнях порадовал клиренс."
+      },
+      {
+        "author": "Тимур",
+        "stars": 4,
+        "text": "Для открывания двери багажника нужно оставлять место позади."
+      }
+    ]
+  },
+  {
+    "id": "car-320",
+    "brand": "Porsche",
+    "model": "911 Carrera T",
+    "body": "Купе",
+    "year": 2023,
+    "city": "Алматы",
+    "price": 98500000,
+    "mileage": 35500,
+    "color": "Розовый",
+    "liters": "3.0",
+    "power": 379,
+    "fuel": "Бензин",
+    "drive": "Задний",
+    "transmission": "Механика",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/320-1.webp",
+    "photos": [
+      "images/320-1.webp",
+      "images/320-2.webp",
+      "images/320-3.webp",
+      "images/320-4.webp",
+      "images/320-5.webp"
+    ],
+    "video": "yGel4Q0AyPg",
+    "source": "https://motorweek.org/road-tests/2023-porsche-911-carrera-t/",
+    "description": "Заднемоторное купе с оппозитной шестёркой и механической коробкой передач.",
+    "reviews": [
+      {
+        "author": "Елена",
+        "stars": 5,
+        "text": "Короткий ход рычага и точная обратная связь на руле. На серпантине великолепно."
+      },
+      {
+        "author": "Даурен",
+        "stars": 4,
+        "text": "На въезде в паркинг приходится внимательно следить за передним свесом."
+      }
+    ]
+  },
+  {
+    "id": "car-164",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Астана",
+    "price": 16890000,
+    "mileage": 0,
+    "color": "Серый",
+    "liters": "1.6",
+    "power": 231,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/164-1.webp",
+    "photos": [
+      "images/164-1.webp",
+      "images/164-2.webp",
+      "images/164-3.webp",
+      "images/164-4.webp",
+      "images/164-5.webp"
+    ],
+    "video": "M_wLGpmRRb4",
+    "source": "https://motorweek.org/road-tests/2025-hyundai-tucson/",
+    "description": "Полноприводная гибридная версия с шестиступенчатым автоматом.",
+    "reviews": [
+      {
+        "author": "Арман",
+        "stars": 5,
+        "text": "Часто езжу с родителями, им удобно садиться на второй ряд."
+      },
+      {
+        "author": "Арина",
+        "stars": 3,
+        "text": "Понравилось, что для основных настроек остались физические кнопки."
+      }
+    ]
+  },
+  {
+    "id": "car-33",
+    "brand": "Audi",
+    "model": "A6",
+    "body": "Седан",
+    "year": 2026,
+    "city": "Павлодар",
+    "price": 43990000,
+    "mileage": 0,
+    "color": "Чёрный",
+    "liters": "3.0",
+    "power": 362,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/33-1.webp",
+    "photos": [
+      "images/33-1.webp",
+      "images/33-2.webp",
+      "images/33-3.webp",
+      "images/33-4.webp",
+      "images/33-5.webp"
+    ],
+    "video": "Aw51ooFsUXw",
+    "source": "https://motorweek.org/road-tests/2026-audi-a6/",
+    "description": "Седан с полным приводом quattro и трёхлитровым V6.",
+    "reviews": [
+      {
+        "author": "Данияр",
+        "stars": 5,
+        "text": "На загородной дороге плавный разгон и хорошая шумоизоляция."
+      },
+      {
+        "author": "Алихан",
+        "stars": 4,
+        "text": "На глянцевых панелях заметны отпечатки пальцев."
+      }
+    ]
+  },
+  {
+    "id": "car-46",
+    "brand": "Mazda",
+    "model": "CX-5",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Тараз",
+    "price": 18600000,
+    "mileage": 0,
+    "color": "Оливковый",
+    "liters": "2.5",
+    "power": 187,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/46-1.webp",
+    "photos": [
+      "images/46-1.webp",
+      "images/46-2.webp",
+      "images/46-3.webp",
+      "images/46-4.webp",
+      "images/46-5.webp"
+    ],
+    "video": "OTqbmu1gxHQ",
+    "source": "https://motorweek.org/road-tests/2026-mazda-cx-5/",
+    "description": "Кроссовер с атмосферным двигателем и шестиступенчатым автоматом.",
+    "reviews": [
+      {
+        "author": "Роман",
+        "stars": 5,
+        "text": "Руль лёгкий на стоянке, но на скорости хорошо чувствуешь дорогу."
+      },
+      {
+        "author": "Амина",
+        "stars": 5,
+        "text": "Второй ряд просторнее, чем казалось. Хорошая посадка за рулём."
+      }
+    ]
+  },
+  {
+    "id": "car-14",
+    "brand": "Mitsubishi",
+    "model": "Outlander PHEV",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Семей",
+    "price": 22990000,
+    "mileage": 0,
+    "color": "Серебристый",
+    "liters": "2.4",
+    "power": 297,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/14-1.webp",
+    "photos": [
+      "images/14-1.webp",
+      "images/14-2.webp",
+      "images/14-3.webp",
+      "images/14-4.webp",
+      "images/14-5.webp"
+    ],
+    "video": "TebEIMBFD8E",
+    "source": "https://motorweek.org/road-tests/2026-mitsubishi-outlander-phev/",
+    "description": "Подключаемый гибрид с электромоторами на обеих осях.",
+    "reviews": [
+      {
+        "author": "Тимур",
+        "stars": 5,
+        "text": "Заряжаю ночью, утром до офиса хватает электрической тяги."
+      },
+      {
+        "author": "Асель",
+        "stars": 4,
+        "text": "При разложенном третьем ряде места для вещей остаётся мало."
+      }
+    ]
+  },
+  {
+    "id": "car-16",
+    "brand": "Lexus",
+    "model": "ES 350h",
+    "body": "Седан",
+    "year": 2026,
+    "city": "Костанай",
+    "price": 34900000,
+    "mileage": 0,
+    "color": "Серебристый",
+    "liters": "2.5",
+    "power": 244,
+    "fuel": "Гибрид",
+    "drive": "Передний",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/16-1.webp",
+    "photos": [
+      "images/16-1.webp",
+      "images/16-2.webp",
+      "images/16-3.webp",
+      "images/16-4.webp",
+      "images/16-5.webp"
+    ],
+    "video": "3_8vnecRixc",
+    "source": "https://motorweek.org/road-tests/2026-lexus-es/",
+    "description": "Бизнес-седан с гибридным приводом и длинной колёсной базой.",
+    "reviews": [
+      {
+        "author": "Даурен",
+        "stars": 5,
+        "text": "Понравился тихий старт и плавное торможение у светофора."
+      },
+      {
+        "author": "Жанна",
+        "stars": 4,
+        "text": "Высоким пассажирам на заднем диване удобно вытянуть ноги."
+      }
+    ]
+  },
+  {
+    "id": "car-30",
+    "brand": "Mercedes-AMG",
+    "model": "E 53 Wagon",
+    "body": "Универсал",
+    "year": 2026,
+    "city": "Усть-Каменогорск",
+    "price": 74900000,
+    "mileage": 0,
+    "color": "Белый",
+    "liters": "3.0",
+    "power": 577,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/30-1.webp",
+    "photos": [
+      "images/30-1.webp",
+      "images/30-2.webp",
+      "images/30-3.webp",
+      "images/30-4.webp",
+      "images/30-5.webp"
+    ],
+    "video": "VG4CzlVjvK4",
+    "source": "https://motorweek.org/road-tests/2026-mercedes-amg-e-53-wagon/",
+    "description": "Спортивный универсал с подключаемой гибридной системой AMG.",
+    "reviews": [
+      {
+        "author": "Арина",
+        "stars": 5,
+        "text": "Лыжи и сумки поместились без бокса на крышу. Разгон впечатляет."
+      },
+      {
+        "author": "Бекзат",
+        "stars": 4,
+        "text": "В спортивном режиме на разбитом асфальте чувствуется каждый стык."
+      }
+    ]
+  },
+  {
+    "id": "car-35",
+    "brand": "Ford",
+    "model": "Mustang Mach-E",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Кызылорда",
+    "price": 24900000,
+    "mileage": 0,
+    "color": "Красный",
+    "liters": "",
+    "power": 370,
+    "fuel": "Электро",
+    "drive": "Полный",
+    "transmission": "Редуктор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/35-1.webp",
+    "photos": [
+      "images/35-1.webp",
+      "images/35-2.webp",
+      "images/35-3.webp",
+      "images/35-4.webp",
+      "images/35-5.webp"
+    ],
+    "video": "73svkUXCFAE",
+    "source": "https://motorweek.org/road-tests/2026-ford-mustang-mach-e/",
+    "description": "Электрический кроссовер с двумя моторами и передним багажником.",
+    "reviews": [
+      {
+        "author": "Алихан",
+        "stars": 5,
+        "text": "Сразу подхватывает при старте. Понравилось вождение одной педалью."
+      },
+      {
+        "author": "Сауле",
+        "stars": 4,
+        "text": "Перед дальней поездкой по области заранее проверяю зарядные станции."
+      }
+    ]
+  },
+  {
+    "id": "car-41",
+    "brand": "Audi",
+    "model": "Q3",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Туркестан",
+    "price": 26500000,
+    "mileage": 0,
+    "color": "Зелёный",
+    "liters": "2.0",
+    "power": 255,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Робот",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/41-1.webp",
+    "photos": [
+      "images/41-1.webp",
+      "images/41-2.webp",
+      "images/41-3.webp",
+      "images/41-4.webp",
+      "images/41-5.webp"
+    ],
+    "video": "nTf3pddppfY",
+    "source": "https://motorweek.org/road-tests/2026-audi-q3/",
+    "description": "Компактный кроссовер с двухлитровым турбомотором и quattro.",
+    "reviews": [
+      {
+        "author": "Амина",
+        "stars": 5,
+        "text": "На подземной парковке ценю короткий кузов и хороший обзор."
+      },
+      {
+        "author": "Марат",
+        "stars": 5,
+        "text": "Удобный руль и читаемые приборы. На крупных колёсах жестковато."
+      }
+    ]
+  },
+  {
+    "id": "car-51",
+    "brand": "Jeep",
+    "model": "Grand Cherokee",
+    "body": "Внедорожник",
+    "year": 2026,
+    "city": "Актау",
+    "price": 35900000,
+    "mileage": 0,
+    "color": "Серый",
+    "liters": "2.0",
+    "power": 324,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/51-1.webp",
+    "photos": [
+      "images/51-1.webp",
+      "images/51-2.webp",
+      "images/51-3.webp",
+      "images/51-4.webp",
+      "images/51-5.webp"
+    ],
+    "video": "YRFrKTe_jUM",
+    "source": "https://motorweek.org/road-tests/2026-jeep-grand-cherokee/",
+    "description": "Пятиместный внедорожник с новым турбированным двигателем Hurricane.",
+    "reviews": [
+      {
+        "author": "Асель",
+        "stars": 5,
+        "text": "На разбитой дороге к даче едет спокойно, сиденья широкие."
+      },
+      {
+        "author": "Алия",
+        "stars": 4,
+        "text": "В узких проездах мешает ширина кузова."
+      }
+    ]
+  },
+  {
+    "id": "car-54",
+    "brand": "Subaru",
+    "model": "Outback Wilderness",
+    "body": "Универсал",
+    "year": 2026,
+    "city": "Уральск",
+    "price": 23990000,
+    "mileage": 0,
+    "color": "Зелёный",
+    "liters": "2.4",
+    "power": 260,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/54-1.webp",
+    "photos": [
+      "images/54-1.webp",
+      "images/54-2.webp",
+      "images/54-3.webp",
+      "images/54-4.webp",
+      "images/54-5.webp"
+    ],
+    "video": "qyVwV2zH0ZM",
+    "source": "https://motorweek.org/road-tests/2026-subaru-outback-wilderness/",
+    "description": "Универсал повышенной проходимости с оппозитным турбомотором.",
+    "reviews": [
+      {
+        "author": "Максим",
+        "stars": 5,
+        "text": "По колее после дождя доехали к озеру без проблем."
+      },
+      {
+        "author": "Антон",
+        "stars": 3,
+        "text": "Удобно крепить вещи на крыше. На скорости слышны шины."
+      }
+    ]
+  },
+  {
+    "id": "car-55",
+    "brand": "Kia",
+    "model": "K4 Hatchback",
+    "body": "Хэтчбек",
+    "year": 2026,
+    "city": "Кокшетау",
+    "price": 14300000,
+    "mileage": 0,
+    "color": "Золотистый",
+    "liters": "1.6",
+    "power": 190,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/55-1.webp",
+    "photos": [
+      "images/55-1.webp",
+      "images/55-2.webp",
+      "images/55-3.webp",
+      "images/55-4.webp",
+      "images/55-5.webp"
+    ],
+    "video": "augPBOPYRgo",
+    "source": "https://motorweek.org/road-tests/2026-kia-k4-hatchback/",
+    "description": "Пятидверная версия K4 с турбонаддувом и складными задними сиденьями.",
+    "reviews": [
+      {
+        "author": "Бекзат",
+        "stars": 5,
+        "text": "В отличие от седана сюда легко поставить высокую коробку."
+      },
+      {
+        "author": "Лаура",
+        "stars": 4,
+        "text": "На парковке отлично чувствую короткую корму."
+      }
+    ]
+  },
+  {
+    "id": "car-60",
+    "brand": "Honda",
+    "model": "Prelude",
+    "body": "Купе",
+    "year": 2026,
+    "city": "Петропавловск",
+    "price": 22900000,
+    "mileage": 0,
+    "color": "Синий",
+    "liters": "2.0",
+    "power": 200,
+    "fuel": "Гибрид",
+    "drive": "Передний",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/60-1.webp",
+    "photos": [
+      "images/60-1.webp",
+      "images/60-2.webp",
+      "images/60-3.webp",
+      "images/60-4.webp",
+      "images/60-5.webp"
+    ],
+    "video": "r0oxgZBzVTA",
+    "source": "https://motorweek.org/road-tests/2026-honda-prelude/",
+    "description": "Двухдверная гибридная модель с подъёмной задней дверью.",
+    "reviews": [
+      {
+        "author": "Сауле",
+        "stars": 5,
+        "text": "На дуге держится собранно. Порадовала отзывчивость тормозов."
+      },
+      {
+        "author": "Айдос",
+        "stars": 4,
+        "text": "Задние места больше подходят для коротких поездок."
+      }
+    ]
+  },
+  {
+    "id": "car-62",
+    "brand": "Nissan",
+    "model": "Sentra",
+    "body": "Седан",
+    "year": 2026,
+    "city": "Талдыкорган",
+    "price": 12490000,
+    "mileage": 0,
+    "color": "Голубой",
+    "liters": "2.0",
+    "power": 149,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/62-1.webp",
+    "photos": [
+      "images/62-1.webp",
+      "images/62-2.webp",
+      "images/62-3.webp",
+      "images/62-4.webp",
+      "images/62-5.webp"
+    ],
+    "video": "_eU12-l4hXc",
+    "source": "https://motorweek.org/road-tests/2026-nissan-sentra/",
+    "description": "Городской седан с атмосферным мотором и вариатором.",
+    "reviews": [
+      {
+        "author": "Марат",
+        "stars": 5,
+        "text": "Плавно трогается и не дёргается в пробках."
+      },
+      {
+        "author": "Елена",
+        "stars": 5,
+        "text": "Мягкие передние сиденья. При обгоне двигатель слышно отчётливо."
+      }
+    ]
+  },
+  {
+    "id": "car-66",
+    "brand": "Infiniti",
+    "model": "QX60",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Алматы",
+    "price": 34990000,
+    "mileage": 0,
+    "color": "Синий",
+    "liters": "2.0",
+    "power": 268,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/66-1.webp",
+    "photos": [
+      "images/66-1.webp",
+      "images/66-2.webp",
+      "images/66-3.webp",
+      "images/66-4.webp",
+      "images/66-5.webp"
+    ],
+    "video": "y9OLoV1_H3o",
+    "source": "https://motorweek.org/road-tests/2026-infiniti-qx60/",
+    "description": "Трёхрядный кроссовер с турбомотором изменяемой степени сжатия.",
+    "reviews": [
+      {
+        "author": "Алия",
+        "stars": 5,
+        "text": "Тихо и просторно. Даже на втором ряду не укачало."
+      },
+      {
+        "author": "Арман",
+        "stars": 4,
+        "text": "Понравилась отделка дверей и мягкие подлокотники."
+      }
+    ]
+  },
+  {
+    "id": "car-70",
+    "brand": "Honda",
+    "model": "Pilot",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Астана",
+    "price": 28990000,
+    "mileage": 0,
+    "color": "Голубой",
+    "liters": "3.5",
+    "power": 285,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/70-1.webp",
+    "photos": [
+      "images/70-1.webp",
+      "images/70-2.webp",
+      "images/70-3.webp",
+      "images/70-4.webp",
+      "images/70-5.webp"
+    ],
+    "video": "PQYnzd2s-2o",
+    "source": "https://motorweek.org/road-tests/2026-honda-pilot/",
+    "description": "Семейный кроссовер с V6 и десятиступенчатым автоматом.",
+    "reviews": [
+      {
+        "author": "Антон",
+        "stars": 5,
+        "text": "В салоне много ниш. Вещи детей больше не лежат на полу."
+      },
+      {
+        "author": "Данияр",
+        "stars": 4,
+        "text": "При полной посадке хотелось бы багажник чуть глубже."
+      }
+    ]
+  },
+  {
+    "id": "car-71",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Шымкент",
+    "price": 17990000,
+    "mileage": 0,
+    "color": "Бирюзовый",
+    "liters": "",
+    "power": 214,
+    "fuel": "Электро",
+    "drive": "Передний",
+    "transmission": "Редуктор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/71-1.webp",
+    "photos": [
+      "images/71-1.webp",
+      "images/71-2.webp",
+      "images/71-3.webp",
+      "images/71-4.webp",
+      "images/71-5.webp"
+    ],
+    "video": "mhdUB_uHwRo",
+    "source": "https://motorweek.org/road-tests/2026-nissan-leaf/",
+    "description": "Компактный электрический кроссовер с тяговой батареей под полом.",
+    "reviews": [
+      {
+        "author": "Лаура",
+        "stars": 5,
+        "text": "Перед выездом прогреваю салон от домашней станции. Очень удобно зимой."
+      },
+      {
+        "author": "Роман",
+        "stars": 4,
+        "text": "В городе нравится тишина и отсутствие вибраций."
+      }
+    ]
+  },
+  {
+    "id": "car-74",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Караганда",
+    "price": 20990000,
+    "mileage": 0,
+    "color": "Оливковый",
+    "liters": "2.0",
+    "power": 268,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/74-1.webp",
+    "photos": [
+      "images/74-1.webp",
+      "images/74-2.webp",
+      "images/74-3.webp",
+      "images/74-4.webp",
+      "images/74-5.webp"
+    ],
+    "video": "dxgDhVpj4CE",
+    "source": "https://motorweek.org/road-tests/2026-volkswagen-tiguan-sel-r-line-turbo/",
+    "description": "Исполнение SEL R-Line Turbo с полным приводом 4Motion.",
+    "reviews": [
+      {
+        "author": "Айдос",
+        "stars": 5,
+        "text": "На подъёме запас тяги заметен даже с пассажирами."
+      },
+      {
+        "author": "Максим",
+        "stars": 4,
+        "text": "Быстро нашёл удобную посадку. Приборы хорошо видны днём."
+      }
+    ]
+  },
+  {
+    "id": "car-90",
+    "brand": "Honda",
+    "model": "CR-V TrailSport",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Алматы",
+    "price": 22900000,
+    "mileage": 0,
+    "color": "Оливковый",
+    "liters": "2.0",
+    "power": 204,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/90-1.webp",
+    "photos": [
+      "images/90-1.webp",
+      "images/90-2.webp",
+      "images/90-3.webp",
+      "images/90-4.webp",
+      "images/90-5.webp"
+    ],
+    "video": "WL3C_WmiNbE",
+    "source": "https://motorweek.org/road-tests/2026-honda-cr-v-trailsport-hybrid/",
+    "description": "Гибридный кроссовер в дорожной версии TrailSport с полным приводом.",
+    "reviews": [
+      {
+        "author": "Елена",
+        "stars": 5,
+        "text": "По щебню едет уверенно, особенно понравилась работа подвески."
+      },
+      {
+        "author": "Даурен",
+        "stars": 5,
+        "text": "Задние двери открываются широко, легко установить детское кресло."
+      }
+    ]
+  },
+  {
+    "id": "car-92",
+    "brand": "Genesis",
+    "model": "GV70",
+    "body": "Кроссовер",
+    "year": 2026,
+    "city": "Актобе",
+    "price": 38200000,
+    "mileage": 0,
+    "color": "Серый",
+    "liters": "3.5",
+    "power": 375,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/92-1.webp",
+    "photos": [
+      "images/92-1.webp",
+      "images/92-2.webp",
+      "images/92-3.webp",
+      "images/92-4.webp",
+      "images/92-5.webp"
+    ],
+    "video": "2vSDWnVJ5Sc",
+    "source": "https://motorweek.org/road-tests/2026-genesis-gv70/",
+    "description": "Премиальный кроссовер с бензиновым V6 и двойным турбонаддувом.",
+    "reviews": [
+      {
+        "author": "Арман",
+        "stars": 5,
+        "text": "У передних кресел отличный профиль, спина в дороге не устаёт."
+      },
+      {
+        "author": "Арина",
+        "stars": 3,
+        "text": "Для моего роста сзади немного тесно над головой."
+      }
+    ]
+  },
+  {
+    "id": "car-100",
+    "brand": "Audi",
+    "model": "A5",
+    "body": "Лифтбек",
+    "year": 2025,
+    "city": "Астана",
+    "price": 29990000,
+    "mileage": 13500,
+    "color": "Голубой",
+    "liters": "2.0",
+    "power": 268,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/100-1.webp",
+    "photos": [
+      "images/100-1.webp",
+      "images/100-2.webp",
+      "images/100-3.webp",
+      "images/100-4.webp",
+      "images/100-5.webp"
+    ],
+    "video": "GVng3swyl9w",
+    "source": "https://motorweek.org/road-tests/2025-audi-a5/",
+    "description": "Пятидверный лифтбек с турбомотором и коробкой S tronic.",
+    "reviews": [
+      {
+        "author": "Данияр",
+        "stars": 5,
+        "text": "Через большую дверь багажника удобно грузить чемоданы."
+      },
+      {
+        "author": "Алихан",
+        "stars": 4,
+        "text": "На низкой скорости к отклику коробки пришлось привыкать."
+      }
+    ]
+  },
+  {
+    "id": "car-104",
+    "brand": "Audi",
+    "model": "RS 3",
+    "body": "Седан",
+    "year": 2025,
+    "city": "Алматы",
+    "price": 43800000,
+    "mileage": 13900,
+    "color": "Синий",
+    "liters": "2.5",
+    "power": 394,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/104-1.webp",
+    "photos": [
+      "images/104-1.webp",
+      "images/104-2.webp",
+      "images/104-3.webp",
+      "images/104-4.webp",
+      "images/104-5.webp"
+    ],
+    "video": "dR_oaqtJ-ms",
+    "source": "https://motorweek.org/road-tests/2025-audi-rs-3/",
+    "description": "Спортивный седан с рядным пятицилиндровым турбомотором.",
+    "reviews": [
+      {
+        "author": "Роман",
+        "stars": 5,
+        "text": "Узнаваемый звук пяти цилиндров. Руль очень точный."
+      },
+      {
+        "author": "Амина",
+        "stars": 4,
+        "text": "На лежачих полицейских сильно замедляюсь из-за клиренса."
+      }
+    ]
+  },
+  {
+    "id": "car-105",
+    "brand": "Mercedes-Benz",
+    "model": "GLC 350e",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Атырау",
+    "price": 35400000,
+    "mileage": 14000,
+    "color": "Чёрный",
+    "liters": "2.0",
+    "power": 313,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/105-1.webp",
+    "photos": [
+      "images/105-1.webp",
+      "images/105-2.webp",
+      "images/105-3.webp",
+      "images/105-4.webp",
+      "images/105-5.webp"
+    ],
+    "video": "XWSmFVNB0e8",
+    "source": "https://motorweek.org/road-tests/2025-mercedes-benz-glc-350e/",
+    "description": "Подключаемый гибрид с полным приводом 4MATIC и двухлитровым турбомотором.",
+    "reviews": [
+      {
+        "author": "Тимур",
+        "stars": 5,
+        "text": "Городские дела часто успеваю сделать на одном заряде."
+      },
+      {
+        "author": "Асель",
+        "stars": 4,
+        "text": "На центральном экране много меню, зато карта крупная."
+      }
+    ]
+  },
+  {
+    "id": "car-106",
+    "brand": "Porsche",
+    "model": "Macan Electric",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Алматы",
+    "price": 46990000,
+    "mileage": 14100,
+    "color": "Синий",
+    "liters": "",
+    "power": 355,
+    "fuel": "Электро",
+    "drive": "Задний",
+    "transmission": "Редуктор",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/106-1.webp",
+    "photos": [
+      "images/106-1.webp",
+      "images/106-2.webp",
+      "images/106-3.webp",
+      "images/106-4.webp",
+      "images/106-5.webp"
+    ],
+    "video": "OC3qRg1gy6I",
+    "source": "https://motorweek.org/road-tests/2025-porsche-macan-electric/",
+    "description": "Электрический Macan с задним приводом и 800-вольтовой архитектурой.",
+    "reviews": [
+      {
+        "author": "Даурен",
+        "stars": 5,
+        "text": "Понравилось сочетание быстрого отклика и плавного хода."
+      },
+      {
+        "author": "Жанна",
+        "stars": 5,
+        "text": "Для быстрой зарядки приходится искать подходящую станцию."
+      }
+    ]
+  },
+  {
+    "id": "car-110",
+    "brand": "MINI",
+    "model": "Cooper S",
+    "body": "Хэтчбек",
+    "year": 2025,
+    "city": "Астана",
+    "price": 18900000,
+    "mileage": 14500,
+    "color": "Красный",
+    "liters": "2.0",
+    "power": 201,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/110-1.webp",
+    "photos": [
+      "images/110-1.webp",
+      "images/110-2.webp",
+      "images/110-3.webp",
+      "images/110-4.webp",
+      "images/110-5.webp"
+    ],
+    "video": "oDyKGORd2_A",
+    "source": "https://motorweek.org/road-tests/2025-mini-cooper-s-hardtop-2-door/",
+    "description": "Трёхдверный хэтчбек с круглым центральным дисплеем и турбомотором.",
+    "reviews": [
+      {
+        "author": "Арина",
+        "stars": 5,
+        "text": "Легко нахожу место во дворе. На поворотах машина очень живая."
+      },
+      {
+        "author": "Бекзат",
+        "stars": 4,
+        "text": "У длинных дверей большой радиус открытия."
+      }
+    ]
+  },
+  {
+    "id": "car-120",
+    "brand": "Volvo",
+    "model": "EX30",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Павлодар",
+    "price": 21600000,
+    "mileage": 15500,
+    "color": "Жёлтый",
+    "liters": "",
+    "power": 422,
+    "fuel": "Электро",
+    "drive": "Полный",
+    "transmission": "Редуктор",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/120-1.webp",
+    "photos": [
+      "images/120-1.webp",
+      "images/120-2.webp",
+      "images/120-3.webp",
+      "images/120-4.webp",
+      "images/120-5.webp"
+    ],
+    "video": "X4pNHPXBJ1A",
+    "source": "https://motorweek.org/road-tests/2025-volvo-ex30/",
+    "description": "Компактный электрический кроссовер Twin Motor Performance.",
+    "reviews": [
+      {
+        "author": "Алихан",
+        "stars": 5,
+        "text": "В городе манёвренный, а два мотора дают большой запас динамики."
+      },
+      {
+        "author": "Сауле",
+        "stars": 4,
+        "text": "Контроль скорости на центральном экране потребовал привычки."
+      }
+    ]
+  },
+  {
+    "id": "car-130",
+    "brand": "Audi",
+    "model": "A3",
+    "body": "Седан",
+    "year": 2025,
+    "city": "Тараз",
+    "price": 22990000,
+    "mileage": 16500,
+    "color": "Красный",
+    "liters": "2.0",
+    "power": 201,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/130-1.webp",
+    "photos": [
+      "images/130-1.webp",
+      "images/130-2.webp",
+      "images/130-3.webp",
+      "images/130-4.webp",
+      "images/130-5.webp"
+    ],
+    "video": "0s4B6tZT6D0",
+    "source": "https://motorweek.org/road-tests/2025-audi-a3/",
+    "description": "Компактный седан с полным приводом и роботизированной коробкой.",
+    "reviews": [
+      {
+        "author": "Амина",
+        "stars": 5,
+        "text": "После большого кроссовера радует небольшой радиус разворота."
+      },
+      {
+        "author": "Марат",
+        "stars": 4,
+        "text": "На заднем ряду троим взрослым будет тесно."
+      }
+    ]
+  },
+  {
+    "id": "car-143",
+    "brand": "Toyota",
+    "model": "4Runner",
+    "body": "Внедорожник",
+    "year": 2025,
+    "city": "Семей",
+    "price": 31500000,
+    "mileage": 4700,
+    "color": "Голубой",
+    "liters": "2.4",
+    "power": 278,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/143-1.webp",
+    "photos": [
+      "images/143-1.webp",
+      "images/143-2.webp",
+      "images/143-3.webp",
+      "images/143-4.webp",
+      "images/143-5.webp"
+    ],
+    "video": "cRR5r-KktUg",
+    "source": "https://motorweek.org/road-tests/2025-toyota-4runner/",
+    "description": "Рамный внедорожник с турбомотором и высоким дорожным просветом.",
+    "reviews": [
+      {
+        "author": "Асель",
+        "stars": 5,
+        "text": "На каменистой дороге днище ничего не задело даже с полной загрузкой."
+      },
+      {
+        "author": "Алия",
+        "stars": 4,
+        "text": "Заднее опускное стекло пригодилось для длинных вещей."
+      }
+    ]
+  },
+  {
+    "id": "car-150",
+    "brand": "Lexus",
+    "model": "LX 700h",
+    "body": "Внедорожник",
+    "year": 2025,
+    "city": "Костанай",
+    "price": 85990000,
+    "mileage": 0,
+    "color": "Серебристый",
+    "liters": "3.4",
+    "power": 457,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/150-1.webp",
+    "photos": [
+      "images/150-1.webp",
+      "images/150-2.webp",
+      "images/150-3.webp",
+      "images/150-4.webp",
+      "images/150-5.webp"
+    ],
+    "video": "V_29091fBms",
+    "source": "https://motorweek.org/road-tests/2025-lexus-lx700h/",
+    "description": "Гибридный внедорожник с рамной конструкцией и V6 с двумя турбинами.",
+    "reviews": [
+      {
+        "author": "Жанна",
+        "stars": 5,
+        "text": "На просёлке хорошо изолирует от толчков. Очень тихий салон."
+      },
+      {
+        "author": "Антон",
+        "stars": 5,
+        "text": "Места в городском паркинге ему хватает впритык."
+      }
+    ]
+  },
+  {
+    "id": "car-153",
+    "brand": "BMW",
+    "model": "X3",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Усть-Каменогорск",
+    "price": 39490000,
+    "mileage": 0,
+    "color": "Бежевый",
+    "liters": "3.0",
+    "power": 393,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/153-1.webp",
+    "photos": [
+      "images/153-1.webp",
+      "images/153-2.webp",
+      "images/153-3.webp",
+      "images/153-4.webp",
+      "images/153-5.webp"
+    ],
+    "video": "SIGl-EBPLYA",
+    "source": "https://motorweek.org/road-tests/2025-bmw-x3/",
+    "description": "Кроссовер в версии M50 с рядной шестёркой и приводом xDrive.",
+    "reviews": [
+      {
+        "author": "Бекзат",
+        "stars": 5,
+        "text": "Разгон ровный и уверенный. На трассе хорошо держится в полосе."
+      },
+      {
+        "author": "Лаура",
+        "stars": 4,
+        "text": "Подсветка салона эффектная, вечером убавляю яркость."
+      }
+    ]
+  },
+  {
+    "id": "car-162",
+    "brand": "Kia",
+    "model": "K4",
+    "body": "Седан",
+    "year": 2025,
+    "city": "Кызылорда",
+    "price": 13100000,
+    "mileage": 0,
+    "color": "Белый",
+    "liters": "1.6",
+    "power": 190,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Автомат",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/162-1.webp",
+    "photos": [
+      "images/162-1.webp",
+      "images/162-2.webp",
+      "images/162-3.webp",
+      "images/162-4.webp",
+      "images/162-5.webp"
+    ],
+    "video": "vFXwGo8HSwo",
+    "source": "https://motorweek.org/road-tests/2025-kia-k4/",
+    "description": "Седан GT-Line Turbo с восьмиступенчатым автоматом.",
+    "reviews": [
+      {
+        "author": "Сауле",
+        "stars": 5,
+        "text": "При моём росте за собой сажусь свободно. Удобная спинка."
+      },
+      {
+        "author": "Айдос",
+        "stars": 4,
+        "text": "Сзади небольшое стекло, при парковке выручает камера."
+      }
+    ]
+  },
+  {
+    "id": "car-165",
+    "brand": "Infiniti",
+    "model": "QX80",
+    "body": "Внедорожник",
+    "year": 2025,
+    "city": "Туркестан",
+    "price": 63800000,
+    "mileage": 6900,
+    "color": "Бордовый",
+    "liters": "3.5",
+    "power": 450,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/165-1.webp",
+    "photos": [
+      "images/165-1.webp",
+      "images/165-2.webp",
+      "images/165-3.webp",
+      "images/165-4.webp",
+      "images/165-5.webp"
+    ],
+    "video": "qngavl8SXuU",
+    "source": "https://motorweek.org/road-tests/2025-infiniti-qx80/",
+    "description": "Полноразмерный внедорожник с тремя рядами сидений и наддувным V6.",
+    "reviews": [
+      {
+        "author": "Марат",
+        "stars": 5,
+        "text": "На третьем ряду нормально разместились двое взрослых."
+      },
+      {
+        "author": "Елена",
+        "stars": 4,
+        "text": "В городе приходится заранее выбирать просторное место для стоянки."
+      }
+    ]
+  },
+  {
+    "id": "car-201",
+    "brand": "Genesis",
+    "model": "G80",
+    "body": "Седан",
+    "year": 2025,
+    "city": "Актау",
+    "price": 37700000,
+    "mileage": 10500,
+    "color": "Белый",
+    "liters": "3.5",
+    "power": 375,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/201-1.webp",
+    "photos": [
+      "images/201-1.webp",
+      "images/201-2.webp",
+      "images/201-3.webp",
+      "images/201-4.webp",
+      "images/201-5.webp"
+    ],
+    "video": "_W_ax-h5y-E",
+    "source": "https://motorweek.org/road-tests/2025-genesis-g80/",
+    "description": "Бизнес-седан с V6 и широкоформатным экраном передней панели.",
+    "reviews": [
+      {
+        "author": "Алия",
+        "stars": 5,
+        "text": "Очень нравится сочетание светлого кузова и бордовой кожи."
+      },
+      {
+        "author": "Арман",
+        "stars": 4,
+        "text": "На заднем сиденье можно спокойно работать в дороге."
+      }
+    ]
+  },
+  {
+    "id": "car-210",
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "body": "Кроссовер",
+    "year": 2024,
+    "city": "Уральск",
+    "price": 19200000,
+    "mileage": 24500,
+    "color": "Серый",
+    "liters": "2.5",
+    "power": 277,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/210-1.webp",
+    "photos": [
+      "images/210-1.webp",
+      "images/210-2.webp",
+      "images/210-3.webp",
+      "images/210-4.webp",
+      "images/210-5.webp"
+    ],
+    "video": "PYnQhoE8vgs",
+    "source": "https://motorweek.org/road-tests/2024-hyundai-santa-fe/",
+    "description": "Семейный кроссовер с прямоугольным багажным проёмом и турбомотором.",
+    "reviews": [
+      {
+        "author": "Антон",
+        "stars": 5,
+        "text": "Для палатки и походного стола не пришлось сдвигать второй ряд."
+      },
+      {
+        "author": "Данияр",
+        "stars": 5,
+        "text": "В дождь грязь быстро собирается на задней двери."
+      }
+    ]
+  },
+  {
+    "id": "car-211",
+    "brand": "Porsche",
+    "model": "Panamera 4",
+    "body": "Лифтбек",
+    "year": 2024,
+    "city": "Кокшетау",
+    "price": 72990000,
+    "mileage": 24600,
+    "color": "Синий",
+    "liters": "2.9",
+    "power": 348,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/211-1.webp",
+    "photos": [
+      "images/211-1.webp",
+      "images/211-2.webp",
+      "images/211-3.webp",
+      "images/211-4.webp",
+      "images/211-5.webp"
+    ],
+    "video": "xZ-Q9L4uzak",
+    "source": "https://motorweek.org/road-tests/2024-porsche-panamera/",
+    "description": "Полноприводный спортивный лифтбек с пневматической подвеской.",
+    "reviews": [
+      {
+        "author": "Лаура",
+        "stars": 5,
+        "text": "По трассе идёт легко, при этом на плохой дороге подвеска не трясёт."
+      },
+      {
+        "author": "Роман",
+        "stars": 4,
+        "text": "Низкая посадка понравится не каждому, но сиденья удобные."
+      }
+    ]
+  },
+  {
+    "id": "car-226",
+    "brand": "Subaru",
+    "model": "Forester",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Петропавловск",
+    "price": 18490000,
+    "mileage": 0,
+    "color": "Белый",
+    "liters": "2.5",
+    "power": 180,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Вариатор",
+    "stock": 3,
+    "isPrivate": false,
+    "image": "images/226-1.webp",
+    "photos": [
+      "images/226-1.webp",
+      "images/226-2.webp",
+      "images/226-3.webp",
+      "images/226-4.webp",
+      "images/226-5.webp"
+    ],
+    "video": "SRSWzskm0ug",
+    "source": "https://motorweek.org/road-tests/2025-subaru-forester/",
+    "description": "Кроссовер с оппозитным мотором и симметричным полным приводом.",
+    "reviews": [
+      {
+        "author": "Айдос",
+        "stars": 5,
+        "text": "Из-за большой площади остекления отлично видно перекрёстки."
+      },
+      {
+        "author": "Тимур",
+        "stars": 4,
+        "text": "На даче пригодился клиренс. При разгоне на трассе слышен мотор."
+      }
+    ]
+  },
+  {
+    "id": "car-234",
+    "brand": "Ford",
+    "model": "Ranger",
+    "body": "Пикап",
+    "year": 2024,
+    "city": "Талдыкорган",
+    "price": 18990000,
+    "mileage": 26900,
+    "color": "Синий",
+    "liters": "2.3",
+    "power": 270,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/234-1.webp",
+    "photos": [
+      "images/234-1.webp",
+      "images/234-2.webp",
+      "images/234-3.webp",
+      "images/234-4.webp",
+      "images/234-5.webp"
+    ],
+    "video": "9JWTBi0PoS4",
+    "source": "https://motorweek.org/road-tests/2024-ford-ranger/",
+    "description": "Пикап с двойной кабиной и грузовой платформой для крупного снаряжения.",
+    "reviews": [
+      {
+        "author": "Елена",
+        "stars": 5,
+        "text": "Два велосипеда легко перевозить в кузове."
+      },
+      {
+        "author": "Даурен",
+        "stars": 4,
+        "text": "Пустая машина ощутимо подпрыгивает на поперечных стыках."
+      }
+    ]
+  },
+  {
+    "id": "car-240",
+    "brand": "Hyundai",
+    "model": "Elantra N",
+    "body": "Седан",
+    "year": 2024,
+    "city": "Алматы",
+    "price": 16990000,
+    "mileage": 27500,
+    "color": "Синий",
+    "liters": "2.0",
+    "power": 276,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Робот",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/240-1.webp",
+    "photos": [
+      "images/240-1.webp",
+      "images/240-2.webp",
+      "images/240-3.webp",
+      "images/240-4.webp",
+      "images/240-5.webp"
+    ],
+    "video": "2PjYkyuie3w",
+    "source": "https://motorweek.org/road-tests/2024-hyundai-elantra-n/",
+    "description": "Спортивная версия Elantra с электронноуправляемой блокировкой дифференциала.",
+    "reviews": [
+      {
+        "author": "Арман",
+        "stars": 5,
+        "text": "Отличная боковая поддержка и цепкие тормоза."
+      },
+      {
+        "author": "Арина",
+        "stars": 3,
+        "text": "На каждый день выбираю самый мягкий режим подвески."
+      }
+    ]
+  },
+  {
+    "id": "car-242",
+    "brand": "BMW",
+    "model": "530i",
+    "body": "Седан",
+    "year": 2024,
+    "city": "Астана",
+    "price": 34200000,
+    "mileage": 27700,
+    "color": "Серый",
+    "liters": "2.0",
+    "power": 255,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/242-1.webp",
+    "photos": [
+      "images/242-1.webp",
+      "images/242-2.webp",
+      "images/242-3.webp",
+      "images/242-4.webp",
+      "images/242-5.webp"
+    ],
+    "video": "Ulun13UJXMM",
+    "source": "https://motorweek.org/road-tests/2024-bmw-530i/",
+    "description": "Седан пятой серии с двухлитровым турбомотором и восьмиступенчатым автоматом.",
+    "reviews": [
+      {
+        "author": "Данияр",
+        "stars": 5,
+        "text": "Комфортно держать скорость на трассе. Хорошо настроена коробка."
+      },
+      {
+        "author": "Алихан",
+        "stars": 5,
+        "text": "Климат с экрана настраивать в движении непривычно."
+      }
+    ]
+  },
+  {
+    "id": "car-251",
+    "brand": "Genesis",
+    "model": "GV80",
+    "body": "Кроссовер",
+    "year": 2025,
+    "city": "Шымкент",
+    "price": 41600000,
+    "mileage": 15500,
+    "color": "Серый",
+    "liters": "3.5",
+    "power": 375,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/251-1.webp",
+    "photos": [
+      "images/251-1.webp",
+      "images/251-2.webp",
+      "images/251-3.webp",
+      "images/251-4.webp",
+      "images/251-5.webp"
+    ],
+    "video": "PJj1xwkWA1I",
+    "source": "https://motorweek.org/road-tests/2025-genesis-gv80/",
+    "description": "Большой кроссовер с шестицилиндровым двигателем и полным приводом.",
+    "reviews": [
+      {
+        "author": "Роман",
+        "stars": 5,
+        "text": "После нескольких часов за рулём не пришлось делать перерыв из-за спины."
+      },
+      {
+        "author": "Амина",
+        "stars": 4,
+        "text": "На крупных колёсах мелкие неровности ощущаются сильнее."
+      }
+    ]
+  },
+  {
+    "id": "car-265",
+    "brand": "Lexus",
+    "model": "RX 450h+",
+    "body": "Кроссовер",
+    "year": 2024,
+    "city": "Караганда",
+    "price": 35900000,
+    "mileage": 16900,
+    "color": "Чёрный",
+    "liters": "2.5",
+    "power": 304,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Вариатор",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/265-1.webp",
+    "photos": [
+      "images/265-1.webp",
+      "images/265-2.webp",
+      "images/265-3.webp",
+      "images/265-4.webp",
+      "images/265-5.webp"
+    ],
+    "video": "C4qEbUR7Kk8",
+    "source": "https://motorweek.org/road-tests/2024-lexus-rx450h/",
+    "description": "Подключаемая гибридная версия RX с электромотором на задней оси.",
+    "reviews": [
+      {
+        "author": "Тимур",
+        "stars": 5,
+        "text": "До работы и обратно езжу на электричестве, а на выходных выбираемся за город."
+      },
+      {
+        "author": "Асель",
+        "stars": 4,
+        "text": "Очень мягко трогается, в пробках удобно дозировать ускорение."
+      }
+    ]
+  },
+  {
+    "id": "car-266",
+    "brand": "Mazda",
+    "model": "MX-5 Miata",
+    "body": "Кабриолет",
+    "year": 2024,
+    "city": "Алматы",
+    "price": 15300000,
+    "mileage": 17000,
+    "color": "Белый",
+    "liters": "2.0",
+    "power": 181,
+    "fuel": "Бензин",
+    "drive": "Задний",
+    "transmission": "Механика",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/266-1.webp",
+    "photos": [
+      "images/266-1.webp",
+      "images/266-2.webp",
+      "images/266-3.webp",
+      "images/266-4.webp",
+      "images/266-5.webp"
+    ],
+    "video": "03TWm_O6tn8",
+    "source": "https://motorweek.org/road-tests/2024-mazda-mx-5-miata/",
+    "description": "Двухместный родстер с мягкой складной крышей и задним приводом.",
+    "reviews": [
+      {
+        "author": "Даурен",
+        "stars": 5,
+        "text": "Открыть крышу можно за несколько секунд. Летом выезжаю даже без повода."
+      },
+      {
+        "author": "Жанна",
+        "stars": 4,
+        "text": "Для поездки вдвоём лучше брать мягкие сумки вместо чемодана."
+      }
+    ]
+  },
+  {
+    "id": "car-173",
+    "brand": "Honda",
+    "model": "Odyssey",
+    "body": "Минивэн",
+    "year": 2025,
+    "city": "Актобе",
+    "price": 22300000,
+    "mileage": 7700,
+    "color": "Серый",
+    "liters": "3.5",
+    "power": 280,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/173-1.webp",
+    "photos": [
+      "images/173-1.webp",
+      "images/173-2.webp",
+      "images/173-3.webp",
+      "images/173-4.webp",
+      "images/173-5.webp"
+    ],
+    "video": "PcEwn_JYK1o",
+    "source": "https://motorweek.org/road-tests/2025-honda-odyssey/",
+    "description": "Восьмиместный минивэн со сдвижными дверями и просторным третьим рядом.",
+    "reviews": [
+      {
+        "author": "Арина",
+        "stars": 5,
+        "text": "Очень удобно высаживать детей на узкой парковке."
+      },
+      {
+        "author": "Бекзат",
+        "stars": 4,
+        "text": "Вместились две семьи и сумки на выходные."
+      }
+    ]
+  },
+  {
+    "id": "car-301",
+    "brand": "Lamborghini",
+    "model": "Urus Performante",
+    "body": "Кроссовер",
+    "year": 2024,
+    "city": "Астана",
+    "price": 195000000,
+    "mileage": 20500,
+    "color": "Белый",
+    "liters": "4.0",
+    "power": 657,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/301-1.webp",
+    "photos": [
+      "images/301-1.webp",
+      "images/301-2.webp",
+      "images/301-3.webp",
+      "images/301-4.webp",
+      "images/301-5.webp"
+    ],
+    "video": "gldwQN5X3es",
+    "source": "https://motorweek.org/road-tests/2024-lamborghini-urus-performante/",
+    "description": "Спортивный кроссовер с V8, двойным турбонаддувом и карбоновыми элементами.",
+    "reviews": [
+      {
+        "author": "Алихан",
+        "stars": 5,
+        "text": "Для своих размеров удивительно быстро откликается на руль."
+      },
+      {
+        "author": "Сауле",
+        "stars": 5,
+        "text": "На плохом покрытии подвеска очень плотная."
+      }
+    ]
+  },
+  {
+    "id": "car-321",
+    "brand": "Honda",
+    "model": "Civic Type R",
+    "body": "Хэтчбек",
+    "year": 2023,
+    "city": "Алматы",
+    "price": 23400000,
+    "mileage": 35600,
+    "color": "Красный",
+    "liters": "2.0",
+    "power": 315,
+    "fuel": "Бензин",
+    "drive": "Передний",
+    "transmission": "Механика",
+    "stock": 1,
+    "isPrivate": true,
+    "image": "images/321-1.webp",
+    "photos": [
+      "images/321-1.webp",
+      "images/321-2.webp",
+      "images/321-3.webp",
+      "images/321-4.webp",
+      "images/321-5.webp"
+    ],
+    "video": "ubZjSG2P04k",
+    "source": "https://motorweek.org/road-tests/2023-honda-civic-type-r/",
+    "description": "Спортивный хэтчбек с шестиступенчатой механикой и передним приводом.",
+    "reviews": [
+      {
+        "author": "Амина",
+        "stars": 5,
+        "text": "Механизм переключения передач работает очень чётко."
+      },
+      {
+        "author": "Марат",
+        "stars": 4,
+        "text": "Ковши держат в поворотах отлично, но садиться в них не всем удобно."
+      }
+    ]
+  },
+  {
+    "id": "car-344",
+    "brand": "Toyota",
+    "model": "Crown",
+    "body": "Седан",
+    "year": 2023,
+    "city": "Атырау",
+    "price": 21900000,
+    "mileage": 37900,
+    "color": "Бронзовый",
+    "liters": "2.4",
+    "power": 340,
+    "fuel": "Гибрид",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/344-1.webp",
+    "photos": [
+      "images/344-1.webp",
+      "images/344-2.webp",
+      "images/344-3.webp",
+      "images/344-4.webp",
+      "images/344-5.webp"
+    ],
+    "video": "7FpB-65CEAg",
+    "source": "https://motorweek.org/road-tests/2023-toyota-crown/",
+    "description": "Приподнятый полноприводный седан с силовой установкой Hybrid Max.",
+    "reviews": [
+      {
+        "author": "Асель",
+        "stars": 5,
+        "text": "Садиться легче, чем в низкий седан. Внутри тихо."
+      },
+      {
+        "author": "Алия",
+        "stars": 4,
+        "text": "Задний обзор скромный, зато боковые зеркала удобные."
+      }
+    ]
+  },
+  {
+    "id": "car-353",
+    "brand": "BMW",
+    "model": "330i xDrive",
+    "body": "Седан",
+    "year": 2023,
+    "city": "Алматы",
+    "price": 19990000,
+    "mileage": 38800,
+    "color": "Серебристый",
+    "liters": "2.0",
+    "power": 255,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/353-1.webp",
+    "photos": [
+      "images/353-1.webp",
+      "images/353-2.webp",
+      "images/353-3.webp",
+      "images/353-4.webp",
+      "images/353-5.webp"
+    ],
+    "video": "r6LMsWZJeTc",
+    "source": "https://motorweek.org/road-tests/2023-bmw-330i-xdrive/",
+    "description": "Полноприводная версия третьей серии с четырёхцилиндровым турбомотором.",
+    "reviews": [
+      {
+        "author": "Жанна",
+        "stars": 5,
+        "text": "Руль хорошо передаёт покрытие. Автомат быстро подбирает передачу."
+      },
+      {
+        "author": "Антон",
+        "stars": 3,
+        "text": "На зимней дороге полный привод внушает уверенность."
+      }
+    ]
+  },
+  {
+    "id": "car-343",
+    "brand": "Audi",
+    "model": "RS 6 Avant",
+    "body": "Универсал",
+    "year": 2023,
+    "city": "Астана",
+    "price": 57900000,
+    "mileage": 37800,
+    "color": "Чёрный",
+    "liters": "4.0",
+    "power": 591,
+    "fuel": "Бензин",
+    "drive": "Полный",
+    "transmission": "Автомат",
+    "stock": 1,
+    "isPrivate": false,
+    "image": "images/343-1.webp",
+    "photos": [
+      "images/343-1.webp",
+      "images/343-2.webp",
+      "images/343-3.webp",
+      "images/343-4.webp",
+      "images/343-5.webp"
+    ],
+    "video": "VBxyBmx1HWs",
+    "source": "https://motorweek.org/road-tests/2023-audi-rs-6-avant/",
+    "description": "Универсал серии RS с битурбированным V8 и полным приводом quattro.",
+    "reviews": [
+      {
+        "author": "Бекзат",
+        "stars": 5,
+        "text": "За сложенным вторым рядом поместились два горных велосипеда."
+      },
+      {
+        "author": "Лаура",
+        "stars": 4,
+        "text": "На скоростной дороге едет собранно, а в городе чувствуется ширина кузова."
+      }
+    ]
+  }
+]
