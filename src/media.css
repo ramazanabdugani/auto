@@ -1,0 +1,384 @@
+/* Линии рельефа по краям страницы */
+body {
+  background: linear-gradient(180deg, #fff 0, #f5f7fa 740px, #f6f8fa);
+  isolation: isolate;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: url('./contours.svg?no-inline') left 42% / max(340px, 28vw) auto no-repeat;
+  opacity: 0.61;
+  mask-image: linear-gradient(to right, black, transparent 25%);
+}
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  transform: rotate(180deg);
+  background: url('./contours.svg?no-inline') left 64% / max(340px, 30vw) auto no-repeat;
+  opacity: 0.7;
+  mask-image: linear-gradient(to right, black, transparent 26%);
+}
+header {
+  background: white;
+}
+.car-photo,
+.drive-photo {
+  aspect-ratio: 1.72;
+}
+.car-card {
+  box-shadow:
+    inset 0 0 0 1px #e5e7ea,
+    0 5px 14px #16263606;
+}
+.photo-count,
+.counter {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  right: 13px;
+  bottom: 13px;
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1;
+  color: #fff;
+  background: #10151dbd;
+  backdrop-filter: blur(8px);
+  padding: 6px 9px;
+  border-radius: 7px;
+}
+.photo-count:hover {
+  background: var(--ink);
+  color: white;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: start;
+}
+.car-card {
+  display: flex;
+  flex-direction: column;
+}
+.card-body .score {
+  font-size: 14px;
+  margin: 9px 0 0;
+}
+.card-body .card-price {
+  margin: 10px 0 1px;
+}
+.card-body .per-month {
+  margin-bottom: 14px;
+}
+.card-bottom {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 13px;
+}
+.card-info {
+  line-height: 1.45;
+}
+.score,
+.go-reviews,
+.stars,
+.vote {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+}
+.score {
+  font-weight: 650;
+  white-space: nowrap;
+}
+.score svg,
+.vote svg {
+  color: #ed9507;
+}
+.score span,
+.vote span {
+  color: var(--mute);
+  font-weight: 450;
+}
+.go-reviews {
+  gap: 12px;
+  font-weight: 550;
+  align-self: flex-start;
+}
+.go-reviews:hover {
+  color: var(--accent);
+}
+.stage {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #14191f;
+  touch-action: pan-y pinch-zoom;
+}
+.stage .icon,
+.stage .expand {
+  position: absolute;
+  top: 50%;
+  border-radius: 50%;
+  width: 39px;
+  height: 39px;
+  transform: translateY(-50%);
+  background: #10151d8c;
+  color: white;
+  backdrop-filter: blur(9px);
+  outline-offset: -3px;
+}
+.stage .icon:hover {
+  background: var(--ink);
+}
+.stage .prev {
+  left: 12px;
+}
+.stage .next {
+  right: 12px;
+}
+.stage .expand {
+  inset: auto 12px 12px auto;
+  transform: none;
+  padding: 10px;
+}
+.stage .counter {
+  left: 15px;
+  right: auto;
+  bottom: 15px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 12px;
+  pointer-events: none;
+}
+.stage .detail-photo {
+  aspect-ratio: 862/490;
+}
+.stage .zoom {
+  width: 100%;
+  height: min(49vw, 62dvh);
+  object-fit: contain;
+}
+.modal:has(.zoom) {
+  width: min(1050px, 96vw);
+}
+.thumbs {
+  display: flex;
+  position: relative;
+  overflow-x: auto;
+  gap: 10px;
+  margin-top: 10px;
+  scrollbar-width: thin;
+}
+.thumbs button,
+.uploads button:first-child {
+  display: block;
+  overflow: hidden;
+  flex: 0 0 calc((100% - 40px) / 5);
+  aspect-ratio: 1.5;
+  border-radius: 12px;
+  opacity: 0.79;
+  outline-offset: -3px;
+}
+.thumbs button[aria-pressed='true'],
+.uploads button[aria-pressed='true'] {
+  opacity: 1;
+  outline: 3px solid var(--orange);
+}
+.thumbs img,
+.uploads img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.thumbs button:hover {
+  opacity: 1;
+}
+.photo-caption {
+  margin-top: 10px;
+  font-size: 13px;
+}
+.film {
+  aspect-ratio: 16/9;
+  width: 100%;
+  max-height: 58dvh;
+  display: block;
+  border: 0;
+  border-radius: 16px;
+  background: #10151d;
+}
+.film-info {
+  margin: 18px 0 10px;
+}
+.external-note {
+  text-align: center;
+}
+.external-note .text-btn {
+  justify-content: center;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+.film-link svg,
+.film-info .text-btn svg {
+  width: 16px;
+  height: 16px;
+}
+.film-filters {
+  max-width: 750px;
+}
+.drive-link {
+  flex: 1;
+}
+.reviews {
+  margin-top: 40px;
+  scroll-margin-top: 20px;
+  outline: none;
+}
+.reviews .inline {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.reviews .soft {
+  background: white;
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.reviews .soft:hover {
+  border-color: var(--orange);
+  color: var(--accent);
+}
+.reviews .caption {
+  margin: 10px 0 16px;
+}
+.review-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 16px;
+}
+.review {
+  background: #fff;
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid var(--hair);
+  overflow-wrap: anywhere;
+}
+.review .stars {
+  margin: 10px 0 14px;
+  gap: 3px;
+}
+.review p {
+  white-space: pre-wrap;
+}
+.review small {
+  background: #f4f5f7;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.vote {
+  gap: 0;
+  flex-wrap: wrap;
+}
+.vote button {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+}
+.vote svg {
+  width: 29px;
+  height: 29px;
+}
+.vote span {
+  margin-left: 10px;
+}
+.uploads {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.uploads > div {
+  position: relative;
+}
+.uploads button:first-child {
+  width: 100%;
+}
+.uploads button:last-child {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: #15181cbd;
+  color: white;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+.own-clip {
+  max-height: 300px;
+  border-radius: 12px;
+  background: var(--ink);
+}
+.video-upload {
+  padding: 14px 8px;
+  gap: 6px;
+}
+@media (max-width: 650px) {
+  .stage .icon,
+  .stage .expand {
+    width: 33px;
+    height: 33px;
+  }
+  .stage .expand {
+    padding: 8px;
+  }
+  .stage .prev {
+    left: 6px;
+  }
+  .stage .next {
+    right: 6px;
+  }
+  .thumbs {
+    gap: 5px;
+  }
+  .thumbs button {
+    flex-basis: calc((100% - 20px) / 5);
+    border-radius: 8px;
+  }
+  .film-filters {
+    grid-template-columns: 1fr;
+  }
+  .review {
+    padding: 18px;
+  }
+  .photo-caption {
+    font-size: 12px;
+  }
+  .reviews .inline {
+    gap: 9px;
+  }
+  .review-list {
+    gap: 12px;
+  }
+}
+@media (max-width: 840px) and (min-width: 481px) {
+  .photo-count {
+    right: 8px;
+    bottom: 8px;
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+}
+@media print {
+  body::before,
+  body::after {
+    display: none;
+  }
+  body {
+    background: #fff;
+  }
+}

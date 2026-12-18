@@ -1,0 +1,579 @@
+@media (min-width: 1550px) {
+  .bar {
+    height: 96px;
+  }
+}
+@media (max-width: 1240px) {
+  .wrap {
+    width: 93%;
+  }
+  .bar {
+    gap: 15px;
+    height: 78px;
+  }
+  .logo {
+    font-size: 27px;
+  }
+  .logo img {
+    width: 36px;
+  }
+  nav {
+    font-size: 14px;
+    gap: 19px;
+  }
+  .right {
+    gap: 13px;
+  }
+  .tools {
+    padding-left: 10px;
+    gap: 1px;
+  }
+  .tool {
+    width: 35px;
+  }
+  .sell {
+    padding-inline: 14px;
+    font-size: 14px;
+  }
+  .card-body {
+    padding-inline: 14px;
+  }
+  .card-price {
+    font-size: 21px;
+  }
+  .grid {
+    gap: 18px 16px;
+  }
+}
+@media (max-width: 1100px) {
+  .bar .location {
+    display: none;
+  }
+  .tools:before {
+    display: none;
+  }
+  .tools {
+    padding: 0;
+  }
+  .bar .right {
+    gap: 15px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .filters {
+    grid-template-columns: repeat(4, 1fr) 165px;
+  }
+  .switch button {
+    padding-inline: 14px;
+  }
+  .catalog-head {
+    gap: 16px;
+  }
+}
+@media (max-width: 960px) {
+  .bar nav {
+    display: none;
+  }
+  .mobile-menu,
+  .bar .location {
+    display: flex;
+  }
+  .bar {
+    height: 74px;
+  }
+  .hero-play {
+    font-size: 14px;
+  }
+  .hero-play {
+    gap: 8px;
+  }
+  .hero-play .play-circle {
+    width: 36px;
+    height: 36px;
+  }
+  .grid {
+    gap: 18px 14px;
+  }
+  .filters {
+    grid-template-columns: repeat(4, 1fr) 146px;
+    gap: 8px;
+  }
+  .filters .btn {
+    padding-inline: 12px;
+  }
+  .filters :is(select, .input-btn, .btn) {
+    font-size: 14px;
+    min-height: 46px;
+  }
+  .filters :is(select, .input-btn) {
+    padding-left: 10px;
+  }
+  .filters select {
+    padding-right: 28px;
+  }
+  .filters .select svg {
+    right: 9px;
+  }
+  .catalog h2 {
+    font-size: 27px;
+  }
+  .catalog-head {
+    gap: 12px;
+  }
+  .switch button {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .order .select {
+    position: absolute;
+    inset: 0;
+  }
+  .order select {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+  .order .select svg {
+    display: none;
+  }
+  .order {
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--soft);
+    border-radius: 10px;
+  }
+  .order:focus-within {
+    outline: 2px solid var(--orange);
+  }
+  .order > svg {
+    width: 22px;
+    height: 22px;
+  }
+  .route span {
+    font-size: 15px;
+    padding: 12px;
+  }
+  .route {
+    aspect-ratio: 1.55;
+  }
+  .split {
+    grid-template-columns: minmax(0, 1.25fr) minmax(330px, 1fr);
+    gap: 20px;
+  }
+  .split .pair {
+    gap: 10px;
+  }
+  .split dd,
+  .split dt {
+    font-size: 14px;
+  }
+  .cart-row {
+    grid-template-columns: 100px 1fr;
+    gap: 8px 16px;
+  }
+  .cart-row img {
+    grid-row: span 2;
+  }
+  .cart-row b {
+    grid-column: 2;
+  }
+  .card-body {
+    padding: 14px 12px 11px;
+  }
+  .card-info,
+  .card-bottom span {
+    font-size: 13px;
+  }
+  .card-price {
+    font-size: 20px;
+  }
+  .card-bottom .icon {
+    width: 31px;
+    height: 31px;
+  }
+}
+@media (max-width: 780px) {
+  .wrap {
+    width: 94%;
+  }
+  .bar .location {
+    display: none;
+  }
+  .split {
+    grid-template-columns: 100%;
+    gap: 26px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .catalog-head {
+    flex-wrap: wrap;
+  }
+  .catalog h2 {
+    font-size: 25px;
+  }
+  .switch button {
+    padding-inline: 10px;
+  }
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 16px 0 20px;
+    gap: 10px;
+  }
+  .filters .btn {
+    grid-column: 1/-1;
+  }
+  .filters :is(select, .input-btn) {
+    padding-left: 14px;
+  }
+  .filters .select svg {
+    right: 14px;
+  }
+  .private-intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .foot-main,
+  .foot-note {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .drive-grid {
+    gap: 13px;
+  }
+  .drive-grid .route {
+    aspect-ratio: 1.1;
+  }
+  .route span {
+    font-size: 14px;
+  }
+  .page-title {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .page-title .actions {
+    gap: 6px;
+  }
+  .page-title h1 {
+    font-size: 30px;
+  }
+  .notice {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .notice .text-btn {
+    align-self: flex-start;
+  }
+}
+@media (max-width: 700px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+  .bar {
+    height: 68px;
+  }
+  .logo {
+    font-size: 25px;
+  }
+  .logo img {
+    width: 32px;
+    margin-right: 4px;
+  }
+  .bar .right {
+    gap: 5px;
+  }
+  .bar .tools {
+    gap: 0;
+  }
+  .bar .icon {
+    width: 35px;
+  }
+  .bar .icon svg {
+    width: 21px;
+    height: 21px;
+  }
+  .bar .sell {
+    display: none;
+  }
+  .mobile-menu svg {
+    width: 23px !important;
+    height: 23px !important;
+  }
+  .hero-play .play-circle {
+    width: 32px;
+    height: 32px;
+  }
+  .play-circle svg {
+    width: 14px;
+  }
+  .catalog {
+    margin-top: 26px;
+  }
+  .catalog h2 {
+    width: 100%;
+    font-size: clamp(23px, 6.6vw, 30px);
+    gap: 8px;
+  }
+  .catalog-head {
+    gap: 14px 8px;
+  }
+  .switch button {
+    font-size: 14px;
+    padding-inline: 14px;
+    min-height: 32px;
+  }
+  .filters {
+    margin-top: 12px;
+    gap: 8px;
+  }
+  .filters .btn {
+    min-height: 44px;
+  }
+  .grid {
+    gap: 16px 12px;
+  }
+  .card-body {
+    padding: 12px;
+  }
+  .card-info {
+    min-height: 38px;
+  }
+  .car-photo .save {
+    top: 8px;
+    right: 8px;
+    width: 30px;
+    height: 30px;
+  }
+  .car-photo .save svg {
+    width: 17px;
+  }
+  .badge,
+  .play.mini {
+    left: 7px;
+    font-size: 10px;
+    line-height: 1.1;
+    padding: 6px;
+  }
+  .badge {
+    top: 8px;
+  }
+  .play.mini {
+    bottom: 8px;
+  }
+  .card-bottom {
+    flex-wrap: wrap;
+  }
+  .card-price {
+    font-size: 18px;
+    margin: 8px 0 1px;
+  }
+  .modal-in {
+    padding: 20px 16px;
+  }
+  .modal-heading h2 {
+    font-size: 21px;
+  }
+  .pair {
+    gap: 12px;
+  }
+  .modal .pair .field {
+    font-size: 13px;
+  }
+  .modal .field input,
+  .modal .field select,
+  .panel .field select {
+    font-size: 14px;
+    padding-left: 10px;
+  }
+  .form-foot .btn {
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+  .panel {
+    padding: 18px;
+    border-radius: 16px;
+  }
+  .stack {
+    gap: 16px;
+  }
+  .small-gap {
+    gap: 6px;
+  }
+  .field input,
+  .field textarea {
+    font-size: 16px;
+  }
+  .field input {
+    padding: 0 11px;
+  }
+  .page {
+    padding-top: 12px;
+  }
+  .page-title {
+    margin-bottom: 20px;
+  }
+  .page-title h1 {
+    font-size: 28px;
+  }
+  .page-title .icon {
+    width: 34px;
+    height: 34px;
+  }
+  .sub {
+    font-size: 15px;
+    margin-top: 0;
+  }
+  .section-title {
+    margin: 25px 0 16px;
+  }
+  .drive-grid {
+    grid-template-columns: 1fr;
+  }
+  .drive-grid .route {
+    aspect-ratio: 3.8;
+  }
+  .route span {
+    font-size: 16px;
+    padding: 14px;
+  }
+  .drive-link {
+    font-size: 15px;
+    padding: 12px;
+  }
+  .foot-main {
+    padding: 30px 0;
+  }
+  footer {
+    margin-top: 48px;
+  }
+  .foot-note {
+    gap: 8px;
+  }
+  .receipt h2 {
+    font-size: 23px;
+  }
+  .receipt .line {
+    font-size: 14px;
+  }
+  .receipt .actions .btn {
+    width: 100%;
+  }
+  .receipt .breakdown {
+    font-size: 14px;
+  }
+}
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .card-body {
+    padding: 16px 18px 12px;
+  }
+  .card-info {
+    min-height: initial;
+    font-size: 14px;
+  }
+  .card-body h3 {
+    font-size: 21px;
+  }
+  .card-price {
+    font-size: 23px;
+  }
+  .card-bottom .icon,
+  .car-photo .save {
+    width: 38px;
+    height: 38px;
+  }
+  .car-photo .save {
+    top: 13px;
+    right: 13px;
+  }
+  .car-photo .save svg {
+    width: 20px;
+  }
+  .badge,
+  .play.mini {
+    font-size: 12px;
+    left: 13px;
+    padding: 7px 10px;
+  }
+  .badge {
+    top: 14px;
+  }
+  .play.mini {
+    bottom: 13px;
+  }
+  .methods .btn {
+    font-size: 14px;
+    gap: 4px;
+    padding: 0 8px;
+  }
+  .methods .btn svg {
+    width: 16px;
+  }
+  .credit-line {
+    font-size: 14px;
+  }
+}
+@media (max-width: 370px) {
+  .wrap {
+    width: calc(100% - 24px);
+  }
+  .bar .icon {
+    width: 32px;
+  }
+  .bar .right {
+    gap: 0;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .logo img {
+    width: 28px;
+  }
+  .hero-play {
+    font-size: 13px;
+  }
+  .switch button {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  .form-foot {
+    gap: 6px;
+  }
+  .form-foot .btn {
+    padding: 0 8px;
+  }
+  .stack .pair {
+    grid-template-columns: 1fr;
+  }
+  .cart-row {
+    grid-template-columns: 80px 1fr;
+  }
+  .range .between {
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media (max-width: 780px) {
+  .details > div:first-child {
+    display: contents;
+  }
+  .details .spec-table {
+    order: 3;
+  }
+  .spec-table h2:first-child {
+    margin-top: 0;
+  }
+}
