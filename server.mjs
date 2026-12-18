@@ -14,8 +14,10 @@ const types = {
   css: 'text/css; charset=utf-8',
   json: 'application/json; charset=utf-8',
   webp: 'image/webp',
+  jpg: 'image/jpeg',
   svg: 'image/svg+xml',
   mp4: 'video/mp4',
+  webm: 'video/webm',
   woff2: 'font/woff2',
 }
 // Список разрешённых файлов строится один раз из артефактов Vite.
@@ -48,7 +50,7 @@ createServer((request, response) => {
   let start = 0,
     end = size - 1
   // Плеер может запросить фрагмент файла при перемотке.
-  if (file.type === 'video/mp4') {
+  if (file.type === 'video/mp4' || file.type === 'video/webm') {
     response.setHeader('Accept-Ranges', 'bytes')
     const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range || '')
     if (range) {

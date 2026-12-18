@@ -146,6 +146,36 @@ header {
   object-position: 68% 49%;
   animation: appear 0.35s;
 }
+.promo-frame {
+  container-type: size;
+  overflow: hidden;
+  --focus: 72%;
+}
+.promo-frame video {
+  position: absolute;
+  left: var(--focus);
+  transform: translateX(calc(-1 * var(--focus)));
+  width: 100%;
+  width: max(100%, var(--reel-width, 300cqh));
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+.promo-controls {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.promo-controls .icon svg {
+  width: 17px;
+  height: 17px;
+}
+@media (max-width: 700px) {
+  .promo-frame {
+    --focus: 92%;
+    --reel-width: 260cqh;
+  }
+}
 .showcase:after {
   content: '';
   background:

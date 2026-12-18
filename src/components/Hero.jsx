@@ -1,6 +1,8 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, Snowflake } from 'lucide-react'
+import {
+  ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, Snowflake, Pause, Play, Volume2, VolumeX,
+} from 'lucide-react'
 import { useCatalog } from '../context/Store'
 import { usePrefs } from '../context/Preferences'
 import { nameOf, money } from '../lib/shop'
@@ -12,6 +14,86 @@ const banners = [
   { id: 'car-72', image: 'charyn', tag: 'Для путешествий' },
   { id: 'car-320', image: 'astana', tag: 'От владельца' },
 ]
+
+function ShowroomPromo({ name }) {
+  const { lang } = usePrefs()
+  const video = useRef(null)
+  const [motion] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)'))
+  const [reduced, setReduced] = useState(motion.matches)
+  const [playing, setPlaying] = useState(false)
+  const [muted, setMuted] = useState(true)
+  const [failed, setFailed] = useState(false)
+  const [play, pause, soundOn, soundOff] = {
+    ru: ['Воспроизвести ролик', 'Приостановить ролик', 'Включить звук', 'Выключить звук'],
+    kk: ['Видеоны ойнату', 'Видеоны кідірту', 'Дыбысты қосу', 'Дыбысты өшіру'],
+    en: ['Play video', 'Pause video', 'Unmute', 'Mute'],
+  }[lang]
+
+  useEffect(() => {
+    function change(event) {
+      setPlaying(false)
+      setMuted(true)
+      setReduced(event.matches)
+    }
+    motion.addEventListener('change', change)
+    return () => motion.removeEventListener('change', change)
+  }, [motion])
+
+  function togglePlayback() {
+    const player = video.current
+    if (player.paused) player.play().catch(() => setPlaying(false))
+    else player.pause()
+  }
+
+  if (failed) return <img className="panorama" src="./images/winter.webp" alt={name} />
+  return (
+    <>
+      <div className="panorama promo-frame">
+        <video
+          key={String(reduced)}
+          ref={video}
+          aria-label={name}
+          poster="./images/showroom-poster.jpg"
+          autoPlay={!reduced}
+          muted={muted}
+          loop
+          playsInline
+          preload="metadata"
+          onPlay={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+          onError={(event) => {
+            if (event.target === event.currentTarget) setFailed(true)
+          }}
+        >
+          <source src="./videos/showroom-promo.mp4" type="video/mp4" />
+          <source
+            src="./videos/showroom-promo.webm"
+            type="video/webm"
+            onError={() => setFailed(true)}
+          />
+        </video>
+      </div>
+      <div className="banner-nav promo-controls">
+        <button
+          type="button"
+          className="icon"
+          aria-label={muted ? soundOn : soundOff}
+          onClick={() => setMuted(!muted)}
+        >
+          {muted ? <VolumeX /> : <Volume2 />}
+        </button>
+        <button
+          type="button"
+          className="icon"
+          aria-label={playing ? pause : play}
+          onClick={togglePlayback}
+        >
+          {playing ? <Pause /> : <Play />}
+        </button>
+      </div>
+    </>
+  )
+}
 
 export default function Hero({ onOffer }) {
   const { cars } = useCatalog()
@@ -41,13 +123,17 @@ export default function Hero({ onOffer }) {
           touch.current = null
         }}
       >
-        <img
-          className="panorama"
-          fetchPriority="high"
-          src={'./images/' + image + '.webp'}
-          alt={nameOf(car)}
-          key={image}
-        />
+        {promo ? (
+          <ShowroomPromo name={nameOf(car)} />
+        ) : (
+          <img
+            className="panorama"
+            fetchPriority="high"
+            src={'./images/' + image + '.webp'}
+            alt={nameOf(car)}
+            key={image}
+          />
+        )}
         <div className="banner-inner wrap">
           <div className="banner-text" aria-live="polite">
             <div className="season">
